@@ -1,0 +1,10 @@
+{
+    "colorscheme": "monokai",
+    "tabsize": 4,
+    "tabstospaces": true,
+    "autoindent": true,
+    "ruler": true,
+    "mouse": true,
+    "hlsearch": true,
+    "syntax": true
+}
